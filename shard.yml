@@ -1,0 +1,10 @@
+name: ara5903
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Soil & Land Guide — Guide to soil types and ground cover (ARA 5903, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5903:
+    main: src/main.cr
